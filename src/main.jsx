@@ -31,9 +31,7 @@ import {
 } from 'lucide-react';
 import './styles.css';
 
-/* ------------------------------------------------------------------ */
-/*  Custom GitHub icon (lucide-react 1.x removed brand icons)          */
-/* ------------------------------------------------------------------ */
+
 function GithubIcon({ size = 16, className = '' }) {
   return (
     <svg
