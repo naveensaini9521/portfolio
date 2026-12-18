@@ -28,7 +28,8 @@ import {
   Briefcase,
   Award,
   Cpu,
-  Lock
+  Lock,
+  GitHub
 } from 'lucide-react';
 import './styles.css';
 
