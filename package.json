@@ -9,13 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "framer-motion": "latest",
-    "lucide-react": "^1.48.0",
-    "react": "latest",
-    "react-dom": "latest"
+    "framer-motion": "13.4.4",
+    "lucide-react": "1.48.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "^8.4.4"
+    "@vitejs/plugin-react": "6.1.1",
+    "vite": "8.4.4"
   }
 }
