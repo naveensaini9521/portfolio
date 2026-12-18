@@ -31,7 +31,6 @@ import {
   Lock
 } from 'lucide-react';
 import './styles.css';
-import './portfolio-redesign.css';
 
 
 const IDENTITY = {
@@ -295,7 +294,7 @@ const PROJECTS = [
       'MinIO',
       'Meilisearch'
     ],
-    repo: `${IDENTITY.github}/shopping-mart`
+    repo: `${IDENTITY.github}/e-shopping`
   },
   {
     title: 'DDoS Defense System — ML-Based Traffic Detection',
@@ -422,7 +421,7 @@ const PROJECTS = [
       'Redis',
       'Docker'
     ],
-    repo: `${IDENTITY.github}/Smart-Voting-System-with-Face-Recognition`
+    repo: `${IDENTITY.github}/smart_voting_system_with_face_recognition`
   },
 
 ];
