@@ -28,10 +28,10 @@ import {
   Briefcase,
   Award,
   Cpu,
-  Lock,
-  Github
+  Lock
 } from 'lucide-react';
 import './styles.css';
+import './portfolio-redesign.css';
 
 
 const IDENTITY = {
@@ -295,7 +295,7 @@ const PROJECTS = [
       'MinIO',
       'Meilisearch'
     ],
-    repo: `${IDENTITY.github}/e-shopping`
+    repo: `${IDENTITY.github}/shopping-mart`
   },
   {
     title: 'DDoS Defense System — ML-Based Traffic Detection',
@@ -422,7 +422,7 @@ const PROJECTS = [
       'Redis',
       'Docker'
     ],
-    repo: `${IDENTITY.github}/smart_voting_system_with_face_recognition`
+    repo: `${IDENTITY.github}/Smart-Voting-System-with-Face-Recognition`
   },
 
 ];
@@ -1104,7 +1104,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              <Github size={18} />
+              <GitBranch size={18} />
 
               <span>
                 <small>GitHub</small>
