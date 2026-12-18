@@ -616,7 +616,7 @@ function App() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <Github size={15} /> GitHub
+                  <GitBranch size={15} /> GitHub
                 </a>
 
                 <a
